@@ -29,3 +29,9 @@ class Solution:
             count += number // i
             i *= 5
         return count
+
+
+if __name__ == "__main__":
+    number = int(input("ใส่ตัวเลข: "))
+    result = Solution().find_tailing_zeroes(number)
+    print(result)
